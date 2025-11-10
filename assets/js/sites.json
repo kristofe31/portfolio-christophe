@@ -1,0 +1,34 @@
+{
+  "created": [
+    {
+      "title": "Site personnel de mon club Astro (HTML/CSS)",
+      "description": "Mon premier site statique conçu pour présenter mon parcours et mes projets d’apprentissage.",
+      "url": "https://astromontauban.com/",
+      "source": "https://github.com/kristofe31"
+    },
+
+    {
+      "title": "Site professionel (HTML/CSS)",
+      "description": "Site vitrine pour un tatoueur indépendant à Montauban, mettant en avant son portfolio et ses services.",
+      "url": "https://inkaat-tatouage.netlify.app/",
+      "source": "https://github.com/kristofe31"
+    },
+
+    {
+      "title": "Serveur WoW Pywow Reborn",
+      "description": "Site de présentation prévu pour mon serveur privé World of Warcraft (en développement local).",
+      "url": "",
+      "source": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "title": "Portfolio Pro (Node.js / React)",
+      "description": "Version complète de mon portfolio avec backend Node.js et base de données MongoDB."
+    },
+    {
+      "title": "Gestion de bots WoW (API + React)",
+      "description": "Interface web pour gérer les bots joueurs sur AzerothCore."
+    }
+  ]
+}

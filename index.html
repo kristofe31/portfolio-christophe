@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Christophe</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Farré Christophe</h1>
+    <p>Développeur web full stack en formation chez Studi</p>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+      <a href="#" class="btn-cv" onclick="alert('Le CV sera bientôt disponible en téléchargement !'); return false;">
+  📄 Mon CV (bientôt disponible)
+</a>
+
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+        <h2>À propos de moi</h2>
+            <div class="about-card">
+             <p>
+                Je suis passionné par le développement web et les technologies open source.
+                Actuellement en formation full stack chez Studi, j’aime créer et expérimenter
+                sur des projets concrets, comme mon serveur privé World of Warcraft basé sur AzerothCore.
+            </p>
+         </div>
+    </section>
+
+
+    <section id="projects">
+      <h2>Mes projets</h2>
+
+      <article class="project">
+        <h3>Serveur WoW Pywow Reborn</h3>
+        <p>
+          Un serveur privé World of Warcraft (3.3.5a) propulsé par AzerothCore, configuré pour le PvE 
+          avec un système de bots naturels. Ce projet m’a permis de manipuler la logique serveur et le scripting Lua.
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Portfolio Web</h3>
+        <p>
+          Ce site est mon premier pas vers un portfolio complet. Il a été conçu sous Ubuntu
+          avec une structure évolutive pour accueillir des technologies modernes (React, Node.js, etc.).
+        </p>
+      </article>
+    </section>
+
+    <section id="websites">
+     <h2>Mes sites web</h2>
+      <div id="sites-container">
+          <p>Chargement des projets...</p>
+      </div>
+    </section>
+
+   <section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-card">
+    <p>📧 christophe.farre82000@gmail.com</p>
+    <p>
+      💼 <a href="https://github.com/kristofe31" target="_blank">Mon profil GitHub</a>
+    </p>
+    <p>
+      🌐 <a href="https://astromontauban.com/" target="_blank">Site de l’association AstroMontauban</a>
+    </p>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Farré Christophe - Tous droits réservés</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
